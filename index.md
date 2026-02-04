@@ -1526,7 +1526,7 @@ Your heatmap app (timelines of prevalence since independence, district-level col
         <figcaption class="hero-caption">Caption 3</figcaption>
       </figure>
     </div>
-  </div>   
+  </div>          
 </section>
 
   
